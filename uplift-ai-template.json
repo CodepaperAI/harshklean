@@ -1,0 +1,65 @@
+{
+  "brand": {
+    "name": "HAARSH KLEAN",
+    "website": "https://haarshklean.com/",
+    "blogSubdomain": "https://blog.haarshklean.com/",
+    "phone": "+13069143628",
+    "serviceArea": ["Saskatoon", "Warman", "Martensville", "Osler", "Surrounding Areas"],
+    "voice": [
+      "professional",
+      "local",
+      "personal",
+      "clear",
+      "helpful"
+    ],
+    "visualTheme": {
+      "primary": "#0a0a0a",
+      "secondary": "#ffffff",
+      "neutral": "#f5f5f5",
+      "line": "#e5e5e5",
+      "accent": "#b8945f",
+      "headingFont": "Playfair Display",
+      "bodyFont": "Inter"
+    }
+  },
+  "templates": {
+    "framework": "Next.js App Router",
+    "landingPage": "app/page.jsx",
+    "postRoute": "app/blog/[slug]/page.jsx",
+    "postData": "data/posts.json",
+    "postUrlPattern": "/blog/{slug}"
+  },
+  "postFields": {
+    "title": "SEO-friendly blog title",
+    "slug": "lowercase-url-slug",
+    "metaDescription": "150 to 160 character search description",
+    "excerpt": "Short card and hero summary",
+    "category": "Human-readable category",
+    "categorySlug": "deep-cleaning | move-cleaning | maintenance | local-seo",
+    "primaryKeyword": "Main SEO keyword",
+    "secondaryKeywords": "Array of related keywords",
+    "serviceArea": "City or service area mentioned in the article",
+    "image": "Full URL for image",
+    "imageAlt": "Accessible image description",
+    "publishedAt": "YYYY-MM-DD",
+    "modifiedAt": "YYYY-MM-DD",
+    "readableDate": "Month D, YYYY",
+    "readingTime": "Example: 6 min read",
+    "featured": "Boolean. Use true for the homepage featured article.",
+    "articleHtml": "Rendered article body using h2, h3, p, ul, ol, and internal links",
+    "faq": "Array of objects with question and answer fields"
+  },
+  "recommendedInternalLinks": [
+    "https://haarshklean.com/#services",
+    "https://haarshklean.com/#why-us",
+    "https://haarshklean.com/#contact",
+    "https://blog.haarshklean.com/"
+  ],
+  "publishingNotes": [
+    "Keep posts useful first, then optimize naturally for search.",
+    "Mention Saskatoon or nearby areas only when relevant to the reader.",
+    "Include one quote CTA naturally in the article body when helpful.",
+    "Add new posts to data/posts.json; Next.js automatically renders cards and article pages.",
+    "Run npm run build before deployment."
+  ]
+}
